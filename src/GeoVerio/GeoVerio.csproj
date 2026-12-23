@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Version>0.1.0</Version>
+    <PackageId>GeoVerio</PackageId>
+    <Authors>GeoVerio</Authors>
+    <Description>GeoVerio client for IP, address, sales tax and payroll services.</Description>
+    <PackageProjectUrl>https://www.geoverio.com</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/GeoVerio/geoverio-dotnet</RepositoryUrl>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+    <PathMap>$(MSBuildProjectDirectory)=/src</PathMap>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+    <InternalsVisibleTo Include="Checks" />
+  </ItemGroup>
+</Project>
